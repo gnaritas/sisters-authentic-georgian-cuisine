@@ -1,0 +1,62 @@
+{
+ "slug": "sisters-authentic-georgian-cuisine",
+ "biz": "Sisters Authentic Georgian Cuisine",
+ "detail_name": "Sisters Authentic Georgian Cuisine",
+ "matched_name": "Sisters Authentic Georgian Cuisine",
+ "matched_addr": "705 S Custer Rd, Allen, TX 75013",
+ "fid": "0x864c17004ad7cc75:0xf676e8542375ff37",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-17T06:44:56-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhZx_ZeyoUMHxF2bH3Ua18ASChSKcj57JFXyPX6vnwxIpnncbT-je7V-HdDMF52llZivXMp_bUbtyRVGTtkbyrU6fT266M9XvYIjNy8ieHIC-GTo8A9h2tyjT1hzNCFKZuoVy9pGZeq6_G5=w900-h675-p-k-no",
+   "bytes": 136415,
+   "w": 900,
+   "h": 675,
+   "sha256": "12c0a973e06dc291"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgDYBJzCDP0oJ5w6M10PGLTF2bMUcBgxhfo0T_PKpsOTCIj-PFveXal9Sf8NbSUM7-2rJCjoJyaVRf9m-gidkCIrNzFBKHJYPqq2D8LcLzhhnNntfVrAjlihRCLtb_-86FooigNVOlXOnRC=w900-h675-p-k-no",
+   "bytes": 147194,
+   "w": 900,
+   "h": 675,
+   "sha256": "15342e6a9ea1b9de"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhiSVjD4jGQ_13UMrny8EYX9EDObNtV3lyuBEWlrconN3HmJ06a115O6R9mTytXrkJ7MmaplVAw_iv3d0nFojxiLZzLgFrr48T-ShHSdieYof5bliGpGSD2Sp5lR4FqpZMUx7N2vjzFNN4K=w900-h675-p-k-no",
+   "bytes": 188847,
+   "w": 900,
+   "h": 675,
+   "sha256": "28610131990244f2"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhSekElD4y8A5A2Pw9B-DFZkFlNIhQaULk20VcC8EQm3e7ws3gQV_yfjpodm4U4KMPqJ55NlCIGHOF32JXuyd2Iz8zYTsJqKcCWUHIqbMg8nF1_6tsGlGMGjeFiHc6Li2AmMnuJePlrmh5R=w900-h675-p-k-no",
+   "bytes": 128912,
+   "w": 900,
+   "h": 675,
+   "sha256": "e478a84ad6a8b805"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhlVuJyT5H2F8Q21YnG0dZYRWIunCrtXQ2zwqYV8OaRz3Mqb7q8qYsz7Un8G6zT28bKIMptvzRRpg2Jge0FOmfUcD1eCIZButWpZ1WL3FPTCW5jjV8ny4n5VoVl5aAqfU7k1YeW9aBVfIGl=w900-h675-p-k-no",
+   "bytes": 149378,
+   "w": 900,
+   "h": 675,
+   "sha256": "50b6e990bd738d7a"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjXt_Eo2P1HBKLOjAV4IH8XDxVX3ZTI1hfq3zi6BmoVU6G9NxUwjJgHthqB3QAhDEqdHqx3agQVae41QwROpzxxMqr56SLnME2wDqdpg6NF4Y174qU-cfW0Fe8cX-YonDj4lX4A1N1Fb42l=w900-h675-p-k-no",
+   "bytes": 124180,
+   "w": 900,
+   "h": 675,
+   "sha256": "dfd360b521441be1"
+  }
+ ],
+ "photos_available_on_listing": 10
+}

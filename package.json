@@ -1,0 +1,9 @@
+{
+  "name": "sisters-authentic-georgian-cuisine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sisters Authentic Georgian Cuisine — Georgian restaurant, 705 S Custer Rd Ste 100, Allen, TX 75013 (websites lane)",
+  "main": "server.js",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js" }
+}

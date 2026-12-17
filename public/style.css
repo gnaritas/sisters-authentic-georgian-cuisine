@@ -1,0 +1,75 @@
+/* Sisters Authentic Georgian Cuisine — Allen TX. Hand-rolled, no frameworks.
+   Identity: cream paper + deep Georgian cross-red + olive gold. */
+:root{
+  --paper:#f8f2e7; --paper2:#f1e8d8; --ink:#2a201a; --ink2:#5c4f44;
+  --red:#8c2f21; --red-deep:#6d2317; --gold:#9a7b2f; --line:#d8c9b0;
+  --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --serif:ui-serif,Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16.5px;line-height:1.6}
+a{color:var(--red)}
+a:hover{color:var(--red-deep)}
+img{max-width:100%;display:block}
+.skip{position:absolute;left:-9999px}
+.skip:focus{position:static;display:inline-block;padding:8px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+.top{border-bottom:3px solid var(--red);background:var(--paper)}
+.topwrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}
+.brand{display:flex;flex-direction:column;text-decoration:none;color:var(--ink)}
+.brand b{font-family:var(--serif);font-size:1.25rem;letter-spacing:.02em}
+.brand small{color:var(--ink2);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+.top nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.top nav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.95rem}
+.top nav a:hover{color:var(--red)}
+.navcta{background:var(--red);color:#fff!important;padding:8px 14px;border-radius:6px}
+.navcta:hover{background:var(--red-deep);color:#fff!important}
+.hero{padding:56px 0 40px;background:
+  radial-gradient(1200px 300px at 80% -50px, rgba(140,47,33,.08), transparent 60%), var(--paper)}
+.eyebrow{color:var(--gold);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;margin:0 0 10px}
+h1{font-family:var(--serif);font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin:0 0 14px;color:var(--red-deep)}
+.sub{max-width:640px;color:var(--ink2);font-size:1.06rem}
+.herocta{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 18px;border:2px solid var(--red);border-radius:8px;text-decoration:none;font-weight:700}
+.btn.solid{background:var(--red);color:#fff}
+.btn.solid:hover{background:var(--red-deep);color:#fff}
+.btn:hover{color:var(--red-deep)}
+section{padding:34px 0}
+.sechead{font-family:var(--serif);font-size:1.6rem;margin:0 0 6px;color:var(--ink)}
+.dot{color:var(--red)}
+.secsub{color:var(--ink2);margin:0 0 22px;max-width:640px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:760px){.grid3{grid-template-columns:1fr}}
+.card{background:var(--paper2);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{margin:0 0 8px;font-size:1.08rem}
+.card .n{display:inline-block;background:var(--red);color:#fff;border-radius:6px;padding:2px 8px;font-size:.78rem;margin-right:8px;font-weight:700}
+.card p{margin:8px 0 0;color:var(--ink2);font-size:.95rem}
+.story{background:var(--paper2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story p{max-width:720px}
+.quote{font-family:var(--serif);font-size:1.15rem;color:var(--red-deep);border-left:4px solid var(--red);padding-left:16px;margin:20px 0 6px;max-width:700px}
+.attr{color:var(--ink2);font-size:.9rem;margin:0}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+@media(max-width:760px){.visit{grid-template-columns:1fr}}
+.addr{font-weight:700;margin:0 0 4px}
+.addrline{color:var(--ink2);margin:0 0 14px;font-size:.95rem}
+.hoursbox table{border-collapse:collapse;width:100%;max-width:340px}
+.hoursbox td{padding:6px 10px;border-bottom:1px solid var(--line);font-size:.95rem}
+.hoursbox td:last-child{text-align:right;font-weight:600}
+.note{color:var(--ink2);font-size:.88rem;margin-top:12px}
+.mapframe{width:100%;height:320px;border:1px solid var(--line);border-radius:12px}
+.cform{display:grid;gap:14px;max-width:560px}
+.cform label{font-weight:700;font-size:.9rem;display:block;margin-bottom:4px}
+.cform input,.cform textarea,.cform select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;font:inherit}
+.cform button{justify-self:start;background:var(--red);color:#fff;border:0;border-radius:8px;padding:12px 20px;font-weight:700;font-size:1rem;cursor:pointer}
+.cform button:hover{background:var(--red-deep)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.row2{grid-template-columns:1fr}}
+.crumbs{color:var(--ink2);font-size:.85rem;margin:0 0 10px}
+.crumbs a{text-decoration:none}
+.crumbs .sep{margin:0 6px;color:var(--gold)}
+.footline{border-top:3px solid var(--red);background:var(--paper2);padding:26px 0;margin-top:30px}
+.footline .fn{font-family:var(--serif);font-weight:700;margin:0 0 6px}
+.footline .fd{color:var(--ink2);font-size:.9rem;margin:2px 0}
+.telcta{display:inline-block;background:var(--red);color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:700;margin-top:14px}
+.badge{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;font-size:.82rem;color:var(--ink2);margin:0 6px 8px 0}
